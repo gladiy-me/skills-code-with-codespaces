@@ -1,3 +1,4 @@
 {
+  "name": "Codespace",
   "image": "mcr.microsoft.com/devcontainers/base:debian"
 }
